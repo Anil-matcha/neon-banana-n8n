@@ -1,0 +1,37 @@
+{
+  "name": "n8n-nodes-neon-banana-muapi",
+  "version": "0.1.0",
+  "description": "n8n community node source for Muapi's live Nano Banana Pro routes under the Neon Banana watchlist",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "muapi",
+    "neon-banana",
+    "nano-banana",
+    "image-generation",
+    "image-editing",
+    "google-gemini"
+  ],
+  "license": "MIT",
+  "homepage": "https://muapi.ai/neon-banana",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Anil-matcha/neon-banana-n8n.git"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "lint": "eslint nodes credentials utils --ext .ts"
+  },
+  "files": ["dist"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/NeonBananaMuapiApi.credentials.js"],
+    "nodes": ["dist/nodes/NeonBanana/NeonBanana.node.js"]
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "n8n-workflow": "^1.106.0",
+    "typescript": "^5.0.0"
+  }
+}
